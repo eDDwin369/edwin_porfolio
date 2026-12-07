@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { FiAward } from 'react-icons/fi';
 import './About.css';
 import portraitImg from '../assets/hero_portrait_1776359241317.png';
 
@@ -85,6 +86,35 @@ const About = () => {
                   <div className="job-company">Byjus</div>
                   <div className="job-date">2019 → 2021</div>
                 </div> */}
+              </div>
+            </div>
+
+            <div className="certifications-section">
+              <div className="jobs-header">
+                <h3>Certifications /</h3>
+              </div>
+
+              <div className="jobs-list">
+                <div className="job-item cert-item">
+                  <div className="job-role">
+                    <span className="cert-title-row">
+                      <FiAward className="cert-icon" />
+                      Product Manager Fellowship
+                    </span>
+                  </div>
+                  <div className="job-company">NextLeap</div>
+                  <div className="job-date cert-actions">
+                    <span>Apr 2026</span>
+                    <a
+                      href="/pdfs/product_management_certificate.pdf"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="view-cert-btn"
+                    >
+                      View
+                    </a>
+                  </div>
+                </div>
               </div>
             </div>
           </motion.div>

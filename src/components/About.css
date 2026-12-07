@@ -170,6 +170,57 @@
   font-size: 0.85rem;
 }
 
+/* Certifications */
+.certifications-section {
+  margin-top: 2.5rem;
+}
+
+.cert-item {
+  grid-template-columns: 2fr 1fr auto;
+  gap: 1rem;
+}
+
+.cert-title-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cert-icon {
+  color: #144835;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.cert-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  white-space: nowrap;
+}
+
+.view-cert-btn {
+  display: inline-block;
+  text-decoration: none;
+  background: #144835;
+  color: #ffffff;
+  border: none;
+  padding: 5px 12px;
+  font-size: 0.7rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.view-cert-btn:hover {
+  background: #0f3829;
+  transform: translateY(-1px);
+}
+
 /* Responsive */
 @media (max-width: 1024px) {
   .about-grid {
@@ -199,5 +250,9 @@
   
   .job-date {
     text-align: left;
+  }
+
+  .cert-actions {
+    justify-content: flex-start;
   }
 }

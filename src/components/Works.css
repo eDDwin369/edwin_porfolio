@@ -6,8 +6,49 @@
   font-family: 'Caveat', cursive;
   font-size: 2rem;
   color: var(--text-secondary);
-  margin-bottom: 3rem;
+  margin-bottom: 0;
   transform: rotate(-2deg);
+}
+
+.works-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.works-filter-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #ffffff;
+  border: 1px solid var(--border-color);
+  padding: 0.35rem;
+  border-radius: 9999px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.works-filter-tab {
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.45rem 1rem;
+  border-radius: 9999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.works-filter-tab:hover {
+  color: var(--text-primary);
+}
+
+.works-filter-tab.active {
+  background: var(--text-primary);
+  color: #ffffff;
 }
 
 .projects-list {
@@ -104,4 +145,183 @@
   .project-card:nth-child(even) .project-image {
     order: 2;
   }
+
+  .project-card:nth-child(even) .project-preview-mockup {
+    order: 2;
+  }
+}
+
+/* Category Badge */
+.project-category-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  margin-bottom: 0.9rem;
+}
+
+.badge-ux {
+  background: rgba(228, 37, 88, 0.1);
+  color: var(--accent-pink);
+}
+
+.badge-pm {
+  background: rgba(37, 99, 235, 0.1);
+  color: var(--accent-blue);
+}
+
+/* View PDF Button */
+.project-pdf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.7rem 1.35rem;
+  border-radius: 9999px;
+  border: none;
+  background: var(--text-primary);
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.project-pdf-btn:hover {
+  background: var(--accent-pink);
+  transform: translateY(-2px);
+}
+
+/* Custom Preview Mockups for PDF Case Studies */
+.project-preview-mockup {
+  width: 100%;
+  max-width: 290px;
+  margin: 0 auto;
+  border-radius: 24px;
+  padding: 1.25rem;
+  color: #ffffff;
+  box-shadow: 0 20px 35px -10px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.preview-expedia {
+  background: linear-gradient(145deg, #0d2b56 0%, #1668e3 100%);
+}
+
+.preview-hinge {
+  background: linear-gradient(145deg, #431640 0%, #7a2d74 100%);
+}
+
+.preview-ola {
+  background: linear-gradient(145deg, #111827 0%, #1f2937 100%);
+}
+
+.preview-phone-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  font-weight: 700;
+  opacity: 0.95;
+}
+
+.preview-pill-tag {
+  font-size: 0.68rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.preview-expedia-card,
+.preview-hinge-card,
+.preview-ola-card {
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 16px;
+  padding: 1.1rem;
+}
+
+.preview-expedia-card h4,
+.preview-hinge-card h4,
+.preview-ola-card h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.preview-expedia-card p,
+.preview-hinge-card p,
+.preview-ola-card p {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.preview-icon-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.75rem;
+  font-size: 1.1rem;
+}
+
+.expedia-icon {
+  background: #ffcb00;
+  color: #0d2b56;
+}
+
+.hinge-icon {
+  background: #f9a8d4;
+  color: #431640;
+}
+
+.ola-icon {
+  background: #a3e635;
+  color: #111827;
+}
+
+.preview-mini-chips {
+  display: flex;
+  gap: 0.45rem;
+  flex-wrap: wrap;
+}
+
+.preview-mini-chips span {
+  font-size: 0.72rem;
+  font-weight: 500;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.preview-mini-metrics {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+
+.preview-mini-metrics > div {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 0.6rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.preview-mini-metrics strong {
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.preview-mini-metrics span {
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.78);
 }
