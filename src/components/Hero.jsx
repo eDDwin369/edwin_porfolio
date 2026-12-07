@@ -24,8 +24,8 @@ const Hero = () => {
         >
           <p className="welcome-text">Welcome to my home!</p>
           <h1 className="main-heading">
-            <span className="hi-name">I'm Edwin Antony,</span><br />
-            a UI/UX designer.
+            <span className="hi-name">Edwin Antony,</span><br />
+            Product Designer.
           </h1>
 
           <motion.div
@@ -68,7 +68,7 @@ const Hero = () => {
                 <img src={collabPalmred} alt="PALMRED Logo" className="collab-logo" />
                 <img src={collabPremierArt} alt="Premier Art Logo" className="collab-logo" />
                 <img src={collabFemmar} alt="Femmar Logo" className="collab-logo" />
-                
+
                 {/* Set 2 */}
                 <img src={collabGreenCircle} alt="Green Circle Logo" className="collab-logo" />
                 <img src={collabTicketPouch} alt="Ticket Pouch Logo" className="collab-logo" />
@@ -76,7 +76,7 @@ const Hero = () => {
                 <img src={collabPalmred} alt="PALMRED Logo" className="collab-logo" />
                 <img src={collabPremierArt} alt="Premier Art Logo" className="collab-logo" />
                 <img src={collabFemmar} alt="Femmar Logo" className="collab-logo" />
-                
+
                 {/* Set 3 */}
                 <img src={collabGreenCircle} alt="Green Circle Logo" className="collab-logo" />
                 <img src={collabTicketPouch} alt="Ticket Pouch Logo" className="collab-logo" />
